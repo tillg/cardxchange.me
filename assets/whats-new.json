@@ -534,5 +534,13 @@
   "feature": "A tag that you type with \"#\" is stored without the \"#\".",
   "de": "Ein Schlagwort, das du mit „#“ eingibst, wird ohne „#“ gespeichert.",
   "fr": "Un tag que vous tapez avec « # » est enregistré sans « # »."
+ },
+ {
+  "date": "2026-11-28",
+  "version": "0.2.223",
+  "area": "Contacts",
+  "feature": "When the contact of a person is gone, \"Unlink Missing Contact\" (or `cx person unlink`) forgets it, so that you can delete the person or add them to Contacts again.",
+  "de": "Ist der Kontakt einer Person gelöscht, trennst du ihn mit „Fehlenden Kontakt trennen“; dann lässt sich die Person löschen oder wieder zu Kontakte hinzufügen.",
+  "fr": "Si le contact d’une personne n’existe plus, « Dissocier le contact manquant » le détache ; la personne peut alors être supprimée ou rajoutée à Contacts."
  }
 ]
