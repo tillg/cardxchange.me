@@ -441,6 +441,14 @@
  },
  {
   "date": "2026-11-28",
+  "version": "0.2.224",
+  "area": "App",
+  "feature": "A small cx icon, the mark of the app icon, now shows the data that only cardXchange keeps. It replaces the heart in the edit form.",
+  "de": "Ein kleines cx-Symbol, die Marke des App-Symbols, kennzeichnet nun Daten, die nur cardXchange speichert; es ersetzt das Herz im Formular „Bearbeiten“.",
+  "fr": "Une petite icône cx, la marque de l’icône de l’app, signale désormais les données que seul cardXchange conserve ; elle remplace le cœur du formulaire « Modifier »."
+ },
+ {
+  "date": "2026-11-28",
   "version": "0.2.205",
   "area": "Contacts",
   "feature": "A card update shows when the other person changed their card.",
