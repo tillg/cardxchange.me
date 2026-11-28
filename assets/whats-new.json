@@ -441,6 +441,14 @@
  },
  {
   "date": "2026-11-28",
+  "version": "0.2.291",
+  "area": "Map",
+  "feature": "On the Mac, \"People at this place\" now shows all people of a group pin in a list that scrolls.",
+  "de": "Auf dem Mac zeigt „Personen an diesem Ort“ jetzt alle Personen einer Sammelmarkierung in einer scrollbaren Liste.",
+  "fr": "Sur Mac, « Personnes à cet endroit » affiche maintenant toutes les personnes d’un repère groupé dans une liste défilante."
+ },
+ {
+  "date": "2026-11-28",
   "version": "0.2.282",
   "area": "People",
   "feature": "Search finds \"Łukasz\" when you type \"lukasz\" and ignores double spaces; business cards read addresses and numbers better, and the same number with \"(0)\" is not added twice.",
