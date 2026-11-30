@@ -569,6 +569,22 @@
  },
  {
   "date": "2026-11-30",
+  "version": "0.2.318",
+  "area": "Capture",
+  "feature": "Business cards: tax and bank numbers and dates no longer become phone numbers, and US addresses are read correctly.",
+  "de": "Visitenkarten: Steuer- und Bankangaben und Daten werden keine Telefonnummern, und US-Adressen werden richtig gelesen.",
+  "fr": "Cartes de visite : les numéros fiscaux et bancaires et les dates ne deviennent plus des numéros de téléphone, et les adresses américaines sont bien lues."
+ },
+ {
+  "date": "2026-11-30",
+  "version": "0.2.318",
+  "area": "Contacts",
+  "feature": "A card without a birth year no longer removes the year from the contact.",
+  "de": "Eine Karte ohne Geburtsjahr löscht das Jahr im Kontakt nicht mehr.",
+  "fr": "Une carte sans année de naissance n'efface plus l'année du contact."
+ },
+ {
+  "date": "2026-11-30",
   "version": "0.2.302",
   "area": "Contacts",
   "feature": "The person card shows since when someone receives your card and since when you receive theirs.",
@@ -577,10 +593,34 @@
  },
  {
   "date": "2026-11-30",
+  "version": "0.2.318",
+  "area": "Events",
+  "feature": "The events search finds Ł, Ø and Đ as L, O and D.",
+  "de": "Die Suche nach Ereignissen findet Ł, Ø und Đ wie L, O und D.",
+  "fr": "La recherche des événements trouve Ł, Ø et Đ comme L, O et D."
+ },
+ {
+  "date": "2026-11-30",
+  "version": "0.2.318",
+  "area": "Capture",
+  "feature": "Names such as \"Anna van der Berg\" keep \"van der\" in the family name.",
+  "de": "Namen wie „Anna van der Berg“ behalten „van der“ im Nachnamen.",
+  "fr": "Les noms comme « Anna van der Berg » gardent « van der » dans le nom de famille."
+ },
+ {
+  "date": "2026-11-30",
   "version": "0.2.303",
   "area": "Map",
   "feature": "The map has its own field to search for a place, apart from the search for people.",
   "de": "Die Karte hat ein eigenes Feld für die Suche nach einem Ort, getrennt von der Suche nach Personen.",
   "fr": "La carte a son propre champ pour chercher un lieu, séparé de la recherche des personnes."
+ },
+ {
+  "date": "2026-11-30",
+  "version": "0.2.318",
+  "area": "People",
+  "feature": "The people search finds \"#chess\" as it finds \"chess\".",
+  "de": "Die Suche nach Personen findet „#schach“ wie „schach“.",
+  "fr": "La recherche des personnes trouve « #echecs » comme « echecs »."
  }
 ]
