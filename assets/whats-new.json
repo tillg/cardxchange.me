@@ -566,5 +566,13 @@
   "feature": "When the contact of a person is gone, \"Unlink Missing Contact\" (or `cx person unlink`) forgets it, so that you can delete the person or add them to Contacts again.",
   "de": "Ist der Kontakt einer Person gelöscht, trennst du ihn mit „Fehlenden Kontakt trennen“; dann lässt sich die Person löschen oder wieder zu Kontakte hinzufügen.",
   "fr": "Si le contact d’une personne n’existe plus, « Dissocier le contact manquant » le détache ; la personne peut alors être supprimée ou rajoutée à Contacts."
+ },
+ {
+  "date": "2026-11-30",
+  "version": "0.2.303",
+  "area": "Contacts",
+  "feature": "The person card shows since when someone receives your card and since when you receive theirs.",
+  "de": "Die Personenkarte zeigt, seit wann jemand deine Karte erhält und seit wann du die Karte dieser Person erhältst.",
+  "fr": "La fiche de la personne montre depuis quand elle reçoit votre carte et depuis quand vous recevez la sienne."
  }
 ]
