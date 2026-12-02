@@ -13,7 +13,9 @@
     analytics_storage: "denied"
   });
   gtag("js", new Date());
-  gtag("config", id);
+  // A path below /c/ holds a card code: its token gives read access to a card, so Google gets only "/c/".
+  const isCard = /^\/c(\/|$)/.test(location.pathname);
+  gtag("config", id, isCard ? { page_location: location.origin + "/c/", page_referrer: "" } : {});
   const s = document.createElement("script");
   s.async = true;
   s.src = "https://www.googletagmanager.com/gtag/js?id=" + id;
