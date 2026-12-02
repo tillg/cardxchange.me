@@ -622,5 +622,13 @@
   "feature": "The people search finds \"#chess\" as it finds \"chess\".",
   "de": "Die Suche nach Personen findet „#schach“ wie „schach“.",
   "fr": "La recherche des personnes trouve « #echecs » comme « echecs »."
+ },
+ {
+  "date": "2026-12-02",
+  "version": "0.2.323",
+  "area": "Contacts",
+  "feature": "A card update now shows when someone no longer shares their picture. The picture stays in the contact.",
+  "de": "Eine Kartenänderung zeigt jetzt, wenn jemand sein Bild nicht mehr teilt. Das Bild bleibt im Kontakt.",
+  "fr": "Une mise à jour de la carte montre maintenant quand quelqu’un ne partage plus sa photo. La photo reste dans le contact."
  }
 ]
