@@ -1,0 +1,7 @@
+{
+  "applinks": {
+    "details": [
+      { "appIDs": ["67P25VJ33Z.me.cardxchange.app"], "components": [ { "/": "/c/*" } ] }
+    ]
+  }
+}
