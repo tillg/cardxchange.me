@@ -41,49 +41,51 @@
       <select id="lang" aria-label="Language"><option value="en" selected>English</option><option value="de">Deutsch</option><option value="fr">Français</option></select></label>
   </nav>
 
-  <!-- The answers come from docs/changes/02_exchange_cards/ (issue #5). Mark an answer "coming" until its feature is in the app. -->
+  <!-- The answers describe the card exchange of the app (docs/system/domain.md, cx-links). Mark an answer <span class="soon">…</span> only for a feature that is not in the app. -->
   <article class="doc" data-lang="en">
     <div class="kicker">FAQ</div>
     <h1>Questions about exchanging cards</h1>
-    <p class="note"><b>Coming.</b> Card exchange is not in the app yet. The answers below describe how it will work.</p>
 
-    <h2>I already have the other person in my contacts. Do I get a second contact? <span class="soon">Coming</span></h2>
+    <h2>I already have the other person in my contacts. Do I get a second contact?</h2>
     <p>No. When you receive a card, cardXchange suggests the contacts that have the same phone number or mail address. You choose one of them, or you make a new contact. cardXchange never decides by the name alone.</p>
 
-    <h2>The other person changes their phone number. Which number in my contact changes? <span class="soon">Coming</span></h2>
+    <h2>The other person changes their phone number. Which number in my contact changes?</h2>
     <p>Only the number that you accepted from them last. Numbers that you added yourself stay as they are. If you changed that number by hand, the new number comes as an additional row.</p>
 
-    <h2>What happens when someone stops passing on a field, for example their mobile number? <span class="soon">Coming</span></h2>
-    <p>cardXchange shows you that the field is no longer shared. If you accept, the field is removed from your contact, but only if it still has the value that you received from them.</p>
+    <h2>What happens when someone stops passing on a field, for example their mobile number?</h2>
+    <p>cardXchange shows you that the field is no longer shared. Your contact keeps it, unless you choose “Delete from My Contact”. A delete removes the field only if it still has the value that you received from them.</p>
 
-    <h2>Does a received card replace the picture of my contact? <span class="soon">Coming</span></h2>
-    <p>Not without your yes. A new picture is a card update like each other field: you see the old and the new picture, and you accept or decline.</p>
+    <h2>Does a received card replace the picture of my contact?</h2>
+    <p>Not without your yes. A new picture is a card update like each other field: you see the old and the new picture, and you accept or decline. When someone stops passing on their picture, cardXchange tells you, and your contact keeps the picture.</p>
 
-    <h2>I changed what I pass on in the settings. Who gets the new fields? <span class="soon">Coming</span></h2>
+    <h2>I changed what I pass on in the settings. Who gets the new fields?</h2>
     <p>The cardXchange links that you start after the change. cardXchange links that already exist keep the fields that they had when they started. When the value of a field changes, for example your mobile number, all cardXchange links that pass on that field get the new value.</p>
 
-    <h2>Can I show my card code on the Mac and on the iPad too? <span class="soon">Coming</span></h2>
+    <h2>Can I show my card code on the Mac and on the iPad too?</h2>
     <p>Yes. “Show Code” and “Send Card…” are on the Mac, the iPhone and the iPad. On the Mac, the other person scans your screen.</p>
 
-    <h2>I just installed cardXchange and want to send my card back. What happens? <span class="soon">Coming</span></h2>
+    <h2>Can I send my card in a message?</h2>
+    <p>Yes. “Send Card…” makes a link for one person, valid for 7 days, and you send it in any app. The first person who opens it gets your card. Without cardXchange, the link opens a page on cardxchange.me: install cardXchange, then tap the link again.</p>
+
+    <h2>I just installed cardXchange and want to send my card back. What happens?</h2>
     <p>cardXchange first asks you to choose yourself from your contacts. Then it shows the card that it will pass on. You can change the fields before you send it.</p>
 
-    <h2>Someone accepted my card. How do I see who it is? <span class="soon">Coming</span></h2>
+    <h2>Someone accepted my card. How do I see who it is?</h2>
     <p>Your list of cardXchange links shows the name of the other person’s Apple account, if iCloud gives it. Otherwise it shows the date of the accept. When the other person sends their card back and you accept it, the cardXchange link shows their contact.</p>
 
-    <h2>Where do I see my cardXchange links? <span class="soon">Coming</span></h2>
+    <h2>Where do I see my cardXchange links?</h2>
     <p>On the card of each person: who receives your card, and whose card you receive. In the settings: a list of all your cardXchange links, also the cardXchange links that do not have a contact yet.</p>
 
-    <h2>I have an iPhone, an iPad and a Mac. Where do I accept a card update? <span class="soon">Coming</span></h2>
+    <h2>I have an iPhone, an iPad and a Mac. Where do I accept a card update?</h2>
     <p>On any of them. Your cardXchange links and waiting card updates are on all your devices. The device on which you accept writes the change into your contact.</p>
 
-    <h2>cardXchange talks about several links. What is the difference? <span class="soon">Coming</span></h2>
+    <h2>cardXchange talks about several links. What is the difference?</h2>
     <p>A <i>cardXchange link</i> means that another person receives your card and its updates. The <i>person URL</i> is a row in each contact that cardXchange looks after; it connects the contact to cardXchange, so leave it in place. A <i>card code</i> is the QR code or the web address with which someone starts a cardXchange link with you. <i>Event links</i> are the web addresses that you add to an event.</p>
   </article>
 
 </div></main>
 <footer class="site"><div class="wrap"><span class="wordmark">CARD<span class="x">X</span>CHANGE<span class="me">.ME</span></span>
-  <span class="deployed"><span data-i18n="foot.deployed">Deployed</span> <time data-deployed datetime="2026-12-02T12:00:22+01:00">2026-12-02, 12:00</time></span>
+  <span class="deployed"><span data-i18n="foot.deployed">Deployed</span> <time data-deployed datetime="2026-12-02T15:14:54+01:00">2026-12-02, 15:14</time></span>
   <span><a href="whats-new.html" data-i18n="foot.whatsnew">What’s New</a> · <a href="faq.html" data-i18n="foot.faq">FAQ</a> · <a href="privacy.html" data-i18n="foot.privacy">Privacy</a> · <a href="imprint.html" data-i18n="foot.imprint">Imprint</a></span></div></footer>
 <script src="assets/i18n.js"></script>
 </body>
