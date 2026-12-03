@@ -638,5 +638,13 @@
   "feature": "\"Send Card…\" sends your card as a link in a message, valid for 7 days, for one person. Card codes now open the app through cardxchange.me.",
   "de": "„Karte senden …“ schickt deine Karte als Link in einer Nachricht, 7 Tage gültig, für eine Person. Kartencodes öffnen die App jetzt über cardxchange.me.",
   "fr": "« Envoyer la carte… » envoie votre carte comme lien dans un message, valable 7 jours, pour une personne. Les codes de carte ouvrent maintenant l’app par cardxchange.me."
+ },
+ {
+  "date": "2026-12-03",
+  "version": "0.2.330",
+  "area": "Contacts",
+  "feature": "A card update shows also while the app is open, without a restart. iCloud reports the change silently, without a notification.",
+  "de": "Eine Kartenänderung erscheint auch, während die App offen ist, ohne Neustart. iCloud meldet die Änderung still, ohne Mitteilung.",
+  "fr": "Une mise à jour de la carte s’affiche aussi pendant que l’app est ouverte, sans redémarrage. iCloud signale la modification en silence, sans notification."
  }
 ]
