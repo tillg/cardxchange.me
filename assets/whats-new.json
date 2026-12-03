@@ -646,5 +646,13 @@
   "feature": "A card update shows also while the app is open, without a restart. iCloud reports the change silently, without a notification.",
   "de": "Eine Kartenänderung erscheint auch, während die App offen ist, ohne Neustart. iCloud meldet die Änderung still, ohne Mitteilung.",
   "fr": "Une mise à jour de la carte s’affiche aussi pendant que l’app est ouverte, sans redémarrage. iCloud signale la modification en silence, sans notification."
+ },
+ {
+  "date": "2026-12-03",
+  "version": "0.2.331",
+  "area": "Contacts",
+  "feature": "A card code or card link of your own card shows \"This is your own card code.\" in place of the card. A card link from the camera or from Messages also opens the card on iPhone and iPad.",
+  "de": "Ein Kartencode oder Kartenlink der eigenen Karte zeigt „Das ist dein eigener Kartencode.“ statt der Karte. Ein Kartenlink aus der Kamera oder aus Nachrichten öffnet die Karte jetzt auch auf iPhone und iPad.",
+  "fr": "Un code ou un lien de votre propre carte affiche « C’est votre propre code de carte. » au lieu de la carte. Un lien de carte depuis l’appareil photo ou Messages ouvre aussi la carte sur iPhone et iPad."
  }
 ]
