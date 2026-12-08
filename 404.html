@@ -23,6 +23,7 @@
 </script>
 <style>
   html.card .k-nf, html:not(.card) .k-card { display: none; }
+  html.ios .k-other, html:not(.ios) .k-ios { display: none; }
 </style>
 <script src="/assets/analytics.js"></script>
 </head>
@@ -42,21 +43,24 @@
     <div class="kicker">cardXchange</div>
     <h1>Someone wants to give you their card.</h1>
     <p>This code opens a business card in cardXchange, the self-updating business card. When their phone number, address or job changes, the change flows into your Apple Contacts, and you decide which changes are made.</p>
-    <p>cardXchange is coming to the App Store. Install it, then scan the code or tap the link again.</p>
+    <p class="k-other">cardXchange is coming to the App Store. Install it, then scan the code or tap the link again.</p>
+    <p class="k-ios">Installed? Tap the link again.</p>
     <p><a class="btn fill open-app" href="/" hidden>Open in cardXchange</a> <a class="btn line" href="/">Learn more</a></p>
   </article>
   <article class="doc k-card" data-lang="de" hidden>
     <div class="kicker">cardXchange</div>
     <h1>Jemand möchte dir seine Karte geben.</h1>
     <p>Dieser Code öffnet eine Visitenkarte in cardXchange, der Visitenkarte, die sich selbst aktualisiert. Ändern sich Telefonnummer, Adresse oder Job, fließt die Änderung in deine Apple Kontakte – und du entscheidest, welche Änderungen übernommen werden.</p>
-    <p>cardXchange kommt bald in den App Store. Installiere die App und scanne den Code oder tippe den Link dann noch einmal an.</p>
+    <p class="k-other">cardXchange kommt bald in den App Store. Installiere die App und scanne den Code oder tippe den Link dann noch einmal an.</p>
+    <p class="k-ios">Installiert? Tippe den Link noch einmal an.</p>
     <p><a class="btn fill open-app" href="/" hidden>In cardXchange öffnen</a> <a class="btn line" href="/">Mehr erfahren</a></p>
   </article>
   <article class="doc k-card" data-lang="fr" hidden>
     <div class="kicker">cardXchange</div>
     <h1>Quelqu’un veut vous donner sa carte.</h1>
     <p>Ce code ouvre une carte de visite dans cardXchange, la carte de visite qui se met à jour toute seule. Quand son numéro, son adresse ou son poste change, la modification arrive dans vos Contacts Apple, et vous décidez des modifications appliquées.</p>
-    <p>cardXchange arrive bientôt sur l’App Store. Installez l’app, puis scannez de nouveau le code ou touchez de nouveau le lien.</p>
+    <p class="k-other">cardXchange arrive bientôt sur l’App Store. Installez l’app, puis scannez de nouveau le code ou touchez de nouveau le lien.</p>
+    <p class="k-ios">Installée ? Touchez de nouveau le lien.</p>
     <p><a class="btn fill open-app" href="/" hidden>Ouvrir dans cardXchange</a> <a class="btn line" href="/">En savoir plus</a></p>
   </article>
 
@@ -77,7 +81,7 @@
   </article>
 </div></main>
 <footer class="site"><div class="wrap"><span class="wordmark">CARD<span class="x">X</span>CHANGE<span class="me">.ME</span></span>
-  <span class="deployed"><span data-i18n="foot.deployed">Deployed</span> <time data-deployed datetime="2026-12-03T16:20:06+01:00">2026-12-03, 16:20</time></span>
+  <span class="deployed"><span data-i18n="foot.deployed">Deployed</span> <time data-deployed datetime="2026-12-08T12:36:54+01:00">2026-12-08, 12:36</time></span>
   <span><a href="/whats-new.html" data-i18n="foot.whatsnew">What’s New</a> · <a href="/faq.html" data-i18n="foot.faq">FAQ</a> · <a href="/privacy.html" data-i18n="foot.privacy">Privacy</a> · <a href="/imprint.html" data-i18n="foot.imprint">Imprint</a></span></div></footer>
 <script src="/assets/i18n.js"></script>
 <script>
@@ -86,6 +90,14 @@
     const m = /^\/c\/([A-Za-z0-9_-]{22})\/?$/.exec(location.pathname);
     if (!m) return;
     document.querySelectorAll("a.open-app").forEach(function (a) { a.href = "cx://card/" + m[1]; a.hidden = false; });
+    // On iPhone and iPad the app is not installed, else the system had opened it: forward one time in this tab to the
+    // beta. After the installation, a second tap on the link opens the app. (An iPad reports a Mac, with touch.)
+    const ios = /iPhone|iPad|iPod/.test(navigator.userAgent) || (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 0);
+    if (!ios) return;
+    document.documentElement.classList.add("ios");
+    let forwarded = false;
+    try { forwarded = sessionStorage.getItem("forwarded-" + m[1]) === "1"; sessionStorage.setItem("forwarded-" + m[1], "1"); } catch (e) {}
+    if (!forwarded) location.assign("/testflight");
   })();
 </script>
 </body>
