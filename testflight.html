@@ -6,14 +6,15 @@
 <title>cardXchange beta · TestFlight</title>
 <meta name="robots" content="noindex">
 <meta name="referrer" content="no-referrer">
-<!-- The short address of the beta (docs/system/architecture.md, Website). Until Beta App Review approves the first
-     build, it says "coming soon". Then it forwards to the public TestFlight link https://testflight.apple.com/join/ZRTNwWMS
-     of the tester group, with a meta refresh and location.replace (git history); at the store release, to the App Store. -->
+<!-- The short address of the beta (docs/system/architecture.md, Website): it forwards to the public TestFlight link
+     of the tester group, which stays the same for each new build. At the store release it forwards to the App Store. -->
+<meta http-equiv="refresh" content="0; url=https://testflight.apple.com/join/ZRTNwWMS">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="stylesheet" href="/assets/site.css">
 <script src="/assets/analytics.js"></script>
+<script>location.replace("https://testflight.apple.com/join/ZRTNwWMS");</script>
 </head>
 <body>
 <aside class="rail">
@@ -27,9 +28,8 @@
   </nav>
   <article class="doc">
     <div class="kicker">Beta</div>
-    <h1>The beta for iPhone and iPad is coming soon.</h1>
-    <p>The beta for Mac is ready.</p>
-    <p><a class="btn fill" href="/download">Download for Mac</a> <a class="btn line" href="/">Learn more</a></p>
+    <h1>cardXchange beta for iPhone and iPad</h1>
+    <p><a class="btn fill" href="https://testflight.apple.com/join/ZRTNwWMS">Join the beta in TestFlight</a> <a class="btn line" href="/download">Beta for Mac</a></p>
   </article>
 </div></main>
 <footer class="site"><div class="wrap"><span class="wordmark">CARD<span class="x">X</span>CHANGE<span class="me">.ME</span></span>
