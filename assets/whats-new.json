@@ -654,5 +654,21 @@
   "feature": "A card code or card link of your own card shows \"This is your own card code.\" in place of the card. A card link from the camera or from Messages also opens the card on iPhone and iPad.",
   "de": "Ein Kartencode oder Kartenlink der eigenen Karte zeigt „Das ist dein eigener Kartencode.“ statt der Karte. Ein Kartenlink aus der Kamera oder aus Nachrichten öffnet die Karte jetzt auch auf iPhone und iPad.",
   "fr": "Un code ou un lien de votre propre carte affiche « C’est votre propre code de carte. » au lieu de la carte. Un lien de carte depuis l’appareil photo ou Messages ouvre aussi la carte sur iPhone et iPad."
+ },
+ {
+  "date": "2026-12-11",
+  "version": "0.2.347",
+  "area": "Command line",
+  "feature": "With a store that is not the default store (--store or CX_STORE), cx no longer reads or changes the address book. The new option --contacts turns the address book on for such a store.",
+  "de": "Mit einem Store, der nicht der Standard-Store ist (--store oder CX_STORE), liest und ändert cx das Adressbuch nicht mehr. Die neue Option --contacts schaltet das Adressbuch für einen solchen Store ein.",
+  "fr": "Avec un store qui n’est pas le store par défaut (--store ou CX_STORE), cx ne lit plus et ne modifie plus le carnet d’adresses. La nouvelle option --contacts active le carnet d’adresses pour un tel store."
+ },
+ {
+  "date": "2026-12-11",
+  "version": "0.2.347",
+  "area": "Contacts",
+  "feature": "An error message stays until you close it; a new load of the list no longer removes it. When cardXchange cannot write to Contacts, the app now shows it.",
+  "de": "Eine Fehlermeldung bleibt sichtbar, bis du sie schließt; ein neues Laden der Liste entfernt sie nicht mehr. Wenn cardXchange etwas nicht in Kontakte schreiben kann, zeigt die App das jetzt an.",
+  "fr": "Un message d’erreur reste visible jusqu’à ce que vous le fermiez ; un nouveau chargement de la liste ne le supprime plus. Si cardXchange ne peut pas écrire dans Contacts, l’app l’indique maintenant."
  }
 ]
